@@ -23,9 +23,9 @@ services:
     ports:
       - "8000:8000"
     environment:
-      DATABASE_URL: postgresql://postgres:admin@db:5432/Workout
+      DATABASE_URL: "postgresql db"
       SECRET_KEY: your-secret-key-change-in-production
-      OPENROUTER_API_KEY: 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
+      OPENROUTER_API_KEY: "secret key"
     depends_on:
       - db
     networks:
